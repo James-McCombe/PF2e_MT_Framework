@@ -95,10 +95,16 @@ function chat_display(displayData, broadcast = true, additionalData = { "rollDic
 
 	try {
 		if ("range" in displayData.system && displayData.system.range != null) {
-			if ("increment" in displayData.system.range && displayData.system.range.increment != null) {
-				outputText += "<div>Range Increment: " + String(displayData.system.range.increment) + "ft.</div>";
-			} else if ("max" in displayData.system.range && displayData.system.range.max != null) {
-				outputText += "<div>Max. Range: " + String(displayData.system.range.max) + "ft.</div>";
+			let range = displayData.system.range;
+
+			if (typeof range === "number") {
+				outputText += "<div>Range Increment: " + String(range) + "ft.</div>";
+			} else if (typeof range === "object") {
+				if ("increment" in range && range.increment != null) {
+					outputText += "<div>Range Increment: " + String(range.increment) + "ft.</div>";
+				} else if ("max" in range && range.max != null) {
+					outputText += "<div>Max. Range: " + String(range.max) + "ft.</div>";
+				}
 			}
 		}
 	} catch (e) {

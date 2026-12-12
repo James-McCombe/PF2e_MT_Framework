@@ -248,7 +248,7 @@ function npc_editor(inputData) {
             npcData.items.push({ "_id": generate_uid(20), "flags": { "pz2e": { "linkedWeapon": null } }, "img": "systems/pz2e/icons/default-icons/melee.svg", "name": "New Attack", "sort": 99999999, "system": { "attack": { "value": "" }, "attackEffects": { "custom": "", "value": [] }, "bonus": { "value": 15 }, "damageRolls": { "mjadst6lj09xzqchu9ct": { "damage": "1d10", "damageType": "slashing" } }, "description": { "value": "" }, "publication": { "license": "OGL", "remaster": false, "title": "" }, "rules": [], "slug": null, "traits": { "rarity": "common", "value": [] }, "weaponType": { "value": "melee" } }, "type": "melee" })
         }
         if ("addItem" in inputData) {
-            let allItems = JSON.parse(read_data("PZ2E_Item"));
+            let allItems = JSON.parse(read_data("pz2e_item"));
             if (inputData.newItemName in allItems) {
                 let newItemData = allItems[inputData.newItemName];
                 if ("fileURL" in newItemData) {
