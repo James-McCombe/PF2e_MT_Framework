@@ -29,6 +29,7 @@ function createGMMacros() {
     { "label": "<b>Hazards</b>", "playerEditable": 0, "command": "[macro(\"Compendium_Window@lib:ca.pz2e\"): json.set(\"{}\",\"window\",\"hazard\")]", "tooltip": "Hazard List", "color": "black", "fontColor": "white", "fontSize": "1.25em" },
     { "label": "Spawn PC Party", "playerEditable": 0, "command": "[h: pcLibs = js.ca.pz2e.find_pc_libs()][h, foreach(id, pcLibs), code:{[h: ca.pz2e.Spawn_PC_Token(id)]}]", "tooltip": "Spawns the entire PC Party on the current map at the center of the map." },
     { "label": "End Current Turn", "playerEditable": 0, "command": "[h: js.ca.pz2e.end_turn(getInitiativeToken())]", "tooltip": "End turn for current token with initiative.", "group": "1. Encounters" },
+    { "label": "Next Initiative (Select)", "playerEditable": 0, "command": "[h: ca.pz2e.Next_Initiative()]", "tooltip": "End current turn, advance initiative, select and center on the next token.", "group": "1. Encounters" },
     { "label": "End Encounter", "playerEditable": 0, "command": "[h: js.ca.pz2e.end_encounter()]", "tooltip": "End Encounter Mode.", "group": "1. Encounters" },
     { "label": "Previous Turn", "playerEditable": 0, "command": "[h: js.ca.pz2e.end_turn(getInitiativeToken(), False)]", "tooltip": "Go Back to Previous Token's Turn.", "group": "1. Encounters" },
     { "label": "Add Persistent Damage", "playerEditable": 0, "command": "[h: js.ca.pz2e.add_persistent_damage()]", "tooltip": "Add Persistent Damage to Selected Token.", "group": "2. Conditions" },
