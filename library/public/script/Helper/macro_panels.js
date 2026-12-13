@@ -1,7 +1,7 @@
 "use strict";
 
 function getFrameworkMacros() {
-    let basicMacros = ["<b>Compendium</b>", "<b>Creatures</b>", "<b>Hazards</b>", "Spawn PC Party", "End Current Turn", "End Encounter", "Previous Turn", "Add Persistent Damage", "Add Hero Point", "Use Hero Point", "Remove Hero Point", "Daily Preparations", "Delay/Undelay", "Selected Tokens Skill Check", "Selected Tokens Saving Throw", "Selected Tokens Save"]
+    let basicMacros = ["<b>Compendium</b>", "<b>Creatures</b>", "<b>Hazards</b>", "Spawn PC Party", "End Current Turn", "Next Initiative (Select)", "End Encounter", "Previous Turn", "Add Persistent Damage", "Add Hero Point", "Use Hero Point", "Remove Hero Point", "Daily Preparations", "Delay/Undelay", "Selected Tokens Skill Check", "Selected Tokens Saving Throw", "Selected Tokens Save"]
     return basicMacros.concat(getConditionList());
 }
 
