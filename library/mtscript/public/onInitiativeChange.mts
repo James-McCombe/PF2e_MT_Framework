@@ -10,4 +10,10 @@
 	[h: js.ca.pz2e.on_round_begin()]
 };{}]
 
-[h: js.ca.pz2e.on_turn_begin(json.get(newData,"token"), newData)]
+[h: turnToken = json.get(newData,"token")]
+
+[h, if(turnToken != ""), code:{
+    [h, if(getPropertyType(turnToken) == "PZ2E_Character"), code:{
+        [h: js.ca.pz2e.on_turn_begin(turnToken, newData)]
+    };{}]
+};{}]
