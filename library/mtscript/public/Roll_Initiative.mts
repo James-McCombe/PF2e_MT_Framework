@@ -1,5 +1,8 @@
 [h: token = json.get(macro.args,0)]
-[h: forceEntry = json.get(macro.args,1)]
+[h: forceEntry = false]
+[h, if(json.length(macro.args) > 1), code: {
+    [h: forceEntry = json.get(macro.args,1)]
+}; {}]
 [h: skillName = "Perception"]
 [h: tokenType = "NPC"]
 [h, if(isPC(token)),code:{
